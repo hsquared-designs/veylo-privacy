@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veylo Privacy Policy</title>
+<meta name="description" content="Veylo keeps your photos, files, notes and logins encrypted on your iPhone. It collects no data, has no accounts and makes no network connections.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f7fb;
+    --card: #ffffff;
+    --text: #12151f;
+    --muted: #5b6275;
+    --line: #e3e6ef;
+    --accent: #455ceb;
+    --summary-bg: #eef1ff;
+    --summary-line: #d5dcff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #090b13;
+      --card: #13182b;
+      --text: #eef0f7;
+      --muted: #9aa2b8;
+      --line: #252c45;
+      --accent: #8b9bff;
+      --summary-bg: #161d3a;
+      --summary-line: #2c3770;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    text-rendering: optimizeLegibility;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 56px 24px 72px;
+  }
+  header { text-align: center; margin-bottom: 40px; }
+  header img {
+    width: 88px;
+    height: 88px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(69, 92, 235, 0.25);
+  }
+  h1 {
+    font-size: 34px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 20px 0 6px;
+  }
+  .tagline { color: var(--muted); margin: 0; }
+  .dates { color: var(--muted); font-size: 14px; margin-top: 10px; }
+  .summary {
+    background: var(--summary-bg);
+    border: 1px solid var(--summary-line);
+    border-radius: 18px;
+    padding: 20px 24px;
+    margin-bottom: 36px;
+  }
+  .summary h2 { margin-top: 0; }
+  .summary ul { margin-bottom: 0; }
+  h2 {
+    font-size: 21px;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    margin: 36px 0 8px;
+  }
+  h3 { font-size: 17px; margin: 22px 0 4px; }
+  p, ul { margin: 0 0 14px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  strong { font-weight: 600; }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Veylo app icon">
+    <h1>Veylo Privacy Policy</h1>
+    <p class="tagline">Your privacy. Your control.</p>
+    <p class="dates">Last updated 16 December 2026</p>
+  </header>
+
+  <section class="summary">
+    <h2>The short version</h2>
+    <ul>
+      <li><strong>Veylo collects no data.</strong> Nothing you put in Veylo is sent to us or to anyone else.</li>
+      <li><strong>Everything stays on your iPhone, encrypted.</strong> Veylo has no servers and no accounts, and it makes no network connections.</li>
+      <li><strong>No tracking.</strong> Veylo contains no analytics, advertising or third-party code.</li>
+      <li><strong>We can’t see your vault.</strong> That also means we can’t recover it if you forget your passcode.</li>
+    </ul>
+  </section>
+
+  <p>This policy explains how the Veylo app for iPhone and iPad (“Veylo”, “we”, “us”) handles your information. It applies to the app and to this page.</p>
+
+  <h2>What Veylo keeps on your device</h2>
+  <p>Veylo stores only what you put in it, and only on your device:</p>
+  <ul>
+    <li>Photos and videos you import</li>
+    <li>Files you add</li>
+    <li>Notes you write</li>
+    <li>Logins you save: usernames, passwords, website addresses and notes</li>
+    <li>Your settings, such as the auto-lock time and whether Face ID is on</li>
+    <li>A list of failed unlock attempts, with only the date and time of each, so Veylo can show you when someone tried to get in</li>
+  </ul>
+  <p>Everything in your vault is encrypted with AES-256-GCM. The keys are kept in your device’s Keychain and Secure Enclave and never leave the device. Veylo’s data is excluded from iCloud and device backups, and its Keychain items never sync to iCloud Keychain.</p>
+  <p>This means:</p>
+  <ul>
+    <li>We never have access to your vault, your passcode or your keys.</li>
+    <li>If you forget your passcode, nobody can recover your vault, including us.</li>
+    <li>Your vault doesn’t move to a new device, and restoring a backup doesn’t bring it back.</li>
+    <li>Deleting Veylo, or erasing the vault in Settings, permanently removes everything in it.</li>
+  </ul>
+
+  <h2>Permissions Veylo asks for</h2>
+  <h3>Photos</h3>
+  <p>You choose photos and videos to import using Apple’s photo picker, which gives Veylo only the items you select. After they are encrypted, Veylo asks for access to your photo library so it can delete the originals from Photos. iOS asks you to confirm each delete. Veylo doesn’t read, scan or upload the rest of your library.</p>
+  <h3>Face ID</h3>
+  <p>If you turn on Face ID, iOS handles the face match. Veylo only learns whether the match succeeded; it never receives your face data.</p>
+  <h3>Files</h3>
+  <p>When you add files, Apple’s file picker gives Veylo only the files you choose.</p>
+
+  <h2>The clipboard</h2>
+  <p>When you copy a password, Veylo keeps it on this device only, so it doesn’t reach your other devices through Universal Clipboard. It is cleared after 60 seconds.</p>
+
+  <h2>When information leaves Veylo</h2>
+  <p>Information leaves Veylo only when you choose to send it:</p>
+  <ul>
+    <li><strong>Sharing or exporting.</strong> When you share an item with the share sheet, it goes to the app or person you pick, and their privacy practices apply.</li>
+    <li><strong>Opening a saved website.</strong> This opens the site in your browser. Veylo doesn’t fetch website icons or contact the site itself.</li>
+  </ul>
+
+  <h2>Apple and the App Store</h2>
+  <p>Veylo is distributed through Apple’s App Store, and Apple handles downloads, purchases and updates under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+  <ul>
+    <li>If you allow sharing with app developers in iOS Settings, Apple may give us anonymous, aggregated usage figures and crash reports. These don’t include anything from your vault.</li>
+    <li>If you test Veylo through TestFlight, Apple shares with us what TestFlight provides to developers, such as the name and email address you were invited with, your device model and iOS version, crash reports, and any feedback you choose to send. We use this only to improve Veylo.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Veylo collects no personal information from anyone, including children under 13.</p>
+
+  <h2>Your choices and rights</h2>
+  <p>Because we hold none of your data, there is nothing for us to access, correct, delete or sell on your behalf. You control everything in Veylo directly: you can delete any item, erase the whole vault in Settings, or delete the app.</p>
+  <p>If you email us, we use your message and address only to reply, and we delete them on request.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, we will post the new version on this page and update the date above. If Veylo ever begins collecting any data, this policy and the App Store privacy details will be updated before that version is released.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy in Veylo: <a href="mailto:everypennyprivacy@gmail.com">everypennyprivacy@gmail.com</a></p>
+
+  <footer>
+    This page uses no cookies, analytics or outside resources.
+  </footer>
+</main>
+</body>
+</html>
